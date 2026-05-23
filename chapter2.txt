@@ -1,0 +1,103 @@
+website look the way you'd  like. Coming from tailwind css, most utility classes are the same, so it's not much of a learning curve. The fact that they have components like navbars that have a hamburger menu that appears when you resize the screen saves me time. I used to hate Bootstrap so much, but now that i actually know how to customize it with sass, i love it.
+
+40
+
+
+
+Reply
+
+
+@codefoxx
+3 years ago
+When you figure out that writing CSS from scratch is a huge waste of time learning Bootstrap is a must! Thanks for the quick intro!
+
+26
+
+
+
+Reply
+
+
+1 reply
+
+@jtotheb-ip2hh
+2 years ago
+wow...just now getting back into html and css after an almost-10-year hiatus due to job changes. I'm remembering a lot of the basic stuff, but this kind of thing makes it so much easier! you don't have to style a page from the ground up anymore. I still have a lot to learn, but this is really helpful.
+
+5
+
+
+
+Reply
+
+
+@carlossolrac84
+3 years ago
+thanks, really cool to see visually and quickly how bootsrap works. i hate when people just talk about it in abstract terms, because i want to see it in practice
+
+29
+
+
+
+Reply
+
+
+@lilliesan
+4 years ago
+The best simplified  bootstrap tutorial that i've come across on YT so far!! thank you very much Raddy, I'll becoming for more.
+
+46
+
+
+
+Reply
+
+Raddy
+·
+
+1 reply
+
+@billmaragos2812
+4 years ago
+Very nice video! Easy to understand, straight to the point with no fumbling around, nice examples, provided information with excellent flow up until the end. Overall a smooth introduction to Bootstrap. Cheers!
+
+90
+
+
+
+Reply
+
+Raddy
+·
+
+1 reply
+
+@ammy_d1
+13 days ago
+Bootstrap is so easy, you can directly start learning it without first learning CSS.
+
+
+
+Reply
+
+
+@catewheeler795
+5 years ago
+Thanks for the demo - I'm a beginner and I've been having trouble wrapping my mind around the 12 column system and the concept of breakpoints... this really helped!
+
+67
+
+
+
+Reply
+
+Raddy
+·
+
+1 reply
+
+
+
+
+
+Reply
